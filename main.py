@@ -5,7 +5,9 @@ The blend is a 10.0 g batch at 15% strength: 1.5 g of fragrance oils
 in a lemon-mint top, grapefruit-ginger heart and cedarwood,
 sandalwood and incense base, diluted in 8.5 g of perfumer's alcohol.
 Every weight is a round tenth of a gram, so a kitchen scale that reads
-to 0.1 g can measure the whole recipe.
+to 0.1 g can measure the whole recipe. The base is the heaviest part
+(0.6 g of the 1.5 g of oils), so the dry woods and incense still show
+after the citrus and mint top has flashed off.
 """
 
 import os
